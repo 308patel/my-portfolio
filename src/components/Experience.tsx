@@ -254,7 +254,7 @@ const Experience: React.FC = () => {
               className="glass-card relative md:ml-16 overflow-visible"
             >
               {/* Timeline Dot */}
-              <div className="hidden md:flex absolute -left-16 top-8 w-8 h-8 rounded-full bg-surface border-4 border-primary shadow-[0_0_15px_rgba(59,130,246,0.6)] items-center justify-center z-20">
+              <div className="hidden md:flex absolute -left-16 top-8 w-8 h-8 rounded-full bg-surface border-4 border-primary shadow-[0_0_15px_rgba(22,163,74,0.5)] items-center justify-center z-20">
                 <div className="w-2 h-2 rounded-full bg-primary" />
               </div>
 

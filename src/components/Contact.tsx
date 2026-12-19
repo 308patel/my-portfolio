@@ -158,7 +158,7 @@ const Contact: React.FC = () => {
               <button
                 type="submit"
                 disabled={isLoading}
-                className="w-full py-4 bg-primary hover:bg-primary/9 group hover:shadow-[0_0_20px_rgba(59,130,246,0.3)] text-white font-semibold rounded-xl transition-all flex items-center justify-center gap-2 group disabled:opacity-70 disabled:cursor-not-allowed"
+                className="w-full py-4 bg-primary hover:bg-primary/90 group hover:shadow-[0_0_20px_rgba(22,163,74,0.3)] text-white font-semibold rounded-xl transition-all flex items-center justify-center gap-2 group disabled:opacity-70 disabled:cursor-not-allowed"
               >
                 {isLoading ? (
                   <>

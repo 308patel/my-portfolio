@@ -54,7 +54,7 @@ const Education: React.FC = () => {
                 className="relative z-10"
               >
                 {/* Timeline dot */}
-                <div className="hidden md:flex absolute left-1/2 transform -translate-x-1/2 -mt-2 w-8 h-8 rounded-full bg-surface border-4 border-secondary shadow-[0_0_15px_rgba(139,92,246,0.5)] items-center justify-center z-20">
+                <div className="hidden md:flex absolute left-1/2 transform -translate-x-1/2 -mt-2 w-8 h-8 rounded-full bg-surface border-4 border-secondary shadow-[0_0_15px_rgba(34,197,94,0.45)] items-center justify-center z-20">
                   <div className="w-2 h-2 rounded-full bg-primary"></div>
                 </div>
                 

@@ -33,7 +33,7 @@ function App() {
         style: {
           background: isDark ? '#1e1e1e' : '#ffffff',
           color: isDark ? '#f1f5f9' : '#0f172a',
-          border: `1px solid ${isDark ? 'rgba(59, 130, 246, 0.2)' : 'rgba(59, 130, 246, 0.1)'}`,
+          border: `1px solid ${isDark ? 'rgba(22, 163, 74, 0.2)' : 'rgba(22, 163, 74, 0.1)'}`,
         },
       }} />
       <Navbar isDark={isDark} toggleTheme={toggleTheme} />

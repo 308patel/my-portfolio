@@ -6,10 +6,10 @@ import { Tilt } from "react-tilt";
 const Hero: React.FC = () => {
   return (
     <section id="hero" className="min-h-screen flex items-center justify-center pt-20 pb-12 px-4 relative overflow-hidden">
-      {/* Animated Background Orbs */}
-      <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/30 rounded-full mix-blend-screen filter blur-[128px] animate-blob" />
-      <div className="absolute top-1/3 right-1/4 w-96 h-96 bg-secondary/30 rounded-full mix-blend-screen filter blur-[128px] animate-blob animation-delay-2000" />
-      <div className="absolute -bottom-32 left-1/3 w-96 h-96 bg-purple-500/30 rounded-full mix-blend-screen filter blur-[128px] animate-blob animation-delay-4000" />
+      {/* Subtle Background Glows */}
+      <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/15 rounded-full mix-blend-screen filter blur-[128px] animate-blob" />
+      <div className="absolute top-1/3 right-1/4 w-96 h-96 bg-secondary/15 rounded-full mix-blend-screen filter blur-[128px] animate-blob animation-delay-2000" />
+      <div className="absolute -bottom-32 left-1/3 w-96 h-96 bg-primary/10 rounded-full mix-blend-screen filter blur-[128px] animate-blob animation-delay-4000" />
 
       <div className="container mx-auto max-w-6xl relative z-10">
         <div className="flex flex-col md:flex-row items-center justify-between gap-12 md:gap-16">
@@ -45,7 +45,7 @@ const Hero: React.FC = () => {
             <div className="flex flex-col sm:flex-row gap-4 mb-10">
               <a
                 href="#contact"
-                className="px-8 py-4 bg-gradient-to-r from-primary to-secondary text-white rounded-xl text-center font-medium hover:shadow-[0_0_20px_rgba(59,130,246,0.5)] transition-all duration-300 transform hover:-translate-y-1"
+                className="px-8 py-4 bg-gradient-to-r from-primary to-secondary text-white rounded-xl text-center font-medium hover:shadow-[0_0_20px_rgba(22,163,74,0.4)] transition-all duration-300 transform hover:-translate-y-1"
               >
                 Contact Me
               </a>
