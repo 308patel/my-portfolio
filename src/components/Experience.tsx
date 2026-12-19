@@ -138,20 +138,22 @@ import { motion } from "framer-motion";
 
 const experiences = [
   {
-    role: "Software Engineer",
+    role: "Associate Software Engineer",
     company: "Innvonix Tech Solution Pvt. Ltd.",
     location: "Ahmedabad, Gujarat",
     period: "SEP 2025 - Present",
     description: [
       "Developed and maintained RESTful backend APIs using Node.js and Express.js, supporting scalable and high-performance web applications.",
-      "Implemented core backend business logic for healthcare and food delivery applications, improving workflow efficiency, data processing, and system reliability",
-      "Designed, optimized, and managed SQL databases, including schema design, indexing, and query optimization, to improve data integrity and application performance.",
-      "Collaborated with cross-functional teams, including Web Frontend and React Native developers, to design and integrate Node.js/Express.js backend APIs with client-side applications",
+      "Implemented core backend business logic for healthcare, agritech, and food delivery applications, improving workflow efficiency, data processing, and system reliability",
+      "Designed, optimized, and managed SQL databases (MySQL and PostgreSQL) using Sequelize and TypeORM, including schema design, indexing, migrations, and query optimization, to improve data integrity and application performance.",
+      "Built modular backend services using NestJS and Strapi, implemented role-based access control, background job processing, and integrated third-party services and webhooks such as Twilio and GoHighLevel.",
+      "Collaborated with cross-functional teams, including React Web Frontend and React Native developers, to design and integrate Node.js/Express.js backend APIs with client-side applications",
     ],
     responsibilities: [
       "API Development",
       "Backend Architecture",
       "Database Design",
+      "Third-party Integrations",
       "Code Reviews",
       "Documentation",
     ],
@@ -215,11 +217,14 @@ const experiences = [
 
 const Experience: React.FC = () => {
   return (
-    <section id="experience" className="py-24 px-4 bg-surface relative overflow-hidden">
+    <section
+      id="experience"
+      className="py-24 px-4 bg-surface relative overflow-hidden"
+    >
       <div className="absolute top-0 right-1/4 w-[500px] h-[500px] bg-primary/5 rounded-full blur-[120px] pointer-events-none" />
 
       <div className="container mx-auto max-w-6xl relative z-10">
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -227,7 +232,9 @@ const Experience: React.FC = () => {
           className="text-center mb-16"
         >
           <h2 className="text-3xl md:text-5xl font-bold text-textMain mb-4 flex items-center justify-center gap-3">
-            <span className="text-primary bg-primary/10 p-2 rounded-lg"><Briefcase size={32} /></span>
+            <span className="text-primary bg-primary/10 p-2 rounded-lg">
+              <Briefcase size={32} />
+            </span>
             Work Experience
           </h2>
           <div className="w-24 h-1 bg-gradient-to-r from-primary to-secondary mx-auto rounded-full"></div>
@@ -290,7 +297,8 @@ const Experience: React.FC = () => {
                   <ul className="space-y-3 text-textMuted font-medium">
                     {exp.responsibilities.map((resp, i) => (
                       <li key={i} className="flex items-center gap-2">
-                        <span className="text-secondary opacity-70">▹</span> {resp}
+                        <span className="text-secondary opacity-70">▹</span>{" "}
+                        {resp}
                       </li>
                     ))}
                   </ul>

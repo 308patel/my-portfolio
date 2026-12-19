@@ -36,9 +36,10 @@ const Hero: React.FC = () => {
               Node.js Developer
             </h2>
             <p className="text-lg text-textMuted mb-8 leading-relaxed max-w-xl">
-              Passionate about creating robust backend solutions with 3+ years
-              of experience developing APIs and integrating systems for various
-              industries including automotive, hospitality, and shipping.
+              Passionate about creating robust backend solutions and React web
+              applications with 3+ years of experience developing APIs and
+              integrating systems for various industries including automotive,
+              hospitality, shipping, healthcare, and agritech.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 mb-10">

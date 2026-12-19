@@ -1,5 +1,5 @@
 import React from 'react';
-import { Code, Server, Database } from 'lucide-react';
+import { Code, Server, Database, Layout } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 const About: React.FC = () => {
@@ -43,7 +43,8 @@ const About: React.FC = () => {
             </p>
             <p className="leading-relaxed text-lg">
               I thrive in collaborative environments where I can contribute to the full development lifecycle and continuously
-              expand my technical knowledge.
+              expand my technical knowledge. I'm also experienced in leveraging AI-powered IDEs to speed up development,
+              debugging, and code reviews.
             </p>
           </motion.div>
 
@@ -58,8 +59,9 @@ const About: React.FC = () => {
             <div className="space-y-6">
               {[
                 { icon: <Server size={24} />, title: 'Backend Development', desc: 'I develop scalable and maintainable backend systems using Node.js, Express, NestJs, and Strapi.' },
-                { icon: <Code size={24} />, title: 'API Development', desc: 'I design and implement RESTful APIs that facilitate seamless data exchange between applications.' },
-                { icon: <Database size={24} />, title: 'Database Management', desc: 'I work with MySQL and TypeORM to design efficient database structures and optimize queries.' }
+                { icon: <Code size={24} />, title: 'API Development', desc: 'I design and implement RESTful APIs and integrate third-party services like Twilio and GoHighLevel for seamless data exchange.' },
+                { icon: <Database size={24} />, title: 'Database Management', desc: 'I work with MySQL, PostgreSQL, TypeORM, and Sequelize to design efficient database structures and optimize queries.' },
+                { icon: <Layout size={24} />, title: 'Frontend Development', desc: 'I build and collaborate on modern React.js interfaces that connect cleanly with scalable backend services.' }
               ].map((item, index) => (
                 <motion.div
                   key={index}

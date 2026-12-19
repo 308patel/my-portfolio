@@ -10,11 +10,14 @@ const skills = [
   { name: "MySQL", percentage: 70, color: "bg-primary" },
   { name: "PostgreSQL", percentage: 65, color: "bg-primary" },
   { name: "TypeORM", percentage: 75, color: "bg-primary" },
+  { name: "Sequelize", percentage: 75, color: "bg-primary" },
+  { name: "React.js", percentage: 70, color: "bg-primary" },
   { name: "API Development", percentage: 90, color: "bg-primary" },
 ];
 
 const technologies = [
   "JavaScript",
+  "React.js",
   "Node.js",
   "Express.js",
   "NestJs",
@@ -23,10 +26,15 @@ const technologies = [
   "PostgreSQL",
   "MongoDB",
   "TypeORM",
+  "Sequelize",
   "RESTful APIs",
   "Authentication",
   "Third-party Integrations",
+  "Twilio",
+  "GoHighLevel",
   "Git",
+  "GitHub",
+  "AI-Powered IDEs",
   "Agile Development",
 ];
 
